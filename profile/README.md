@@ -20,7 +20,6 @@
 | Project | What it is |
 |---|---|
 | [**waremax**](https://github.com/darg-labs/waremax) | Deterministic warehouse simulator and RL benchmark for robot fleets, with Gymnasium environments, heuristic baselines and an LLM-agent interface. On `MixedFleetTight-v1`, a one-step rollout over the simulator's own snapshots beats the best hand-written rule by 9.3 ± 2.7 points of service level over 30 benchmark seeds, so there is measured room for learners. |
-| [**awesome-warehouse-simulation**](https://github.com/darg-labs/awesome-warehouse-simulation) | Curated list of open warehouse and fulfilment simulators, RL environments, multi-robot path finding, fleet control and benchmarks. |
 
 ### How we work
 
