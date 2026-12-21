@@ -1,41 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="t d">
 <title id="t">Darg Labs</title>
+<desc id="d">A robot's route on a grid tracing a lowercase d, starting from an amber robot.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#0b1020"/><stop offset="0.55" stop-color="#111a33"/><stop offset="1" stop-color="#1a1530"/>
-  </linearGradient>
-  <linearGradient id="sun" x1="0" x2="0" gradientUnits="userSpaceOnUse" y1="90" y2="330">
-    <stop offset="0" stop-color="#ffd590"/><stop offset="1" stop-color="#ff9a2a"/>
-  </linearGradient>
-  <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-    <stop offset="0" stop-color="#ffb547" stop-opacity="0.45"/><stop offset="1" stop-color="#ffb547" stop-opacity="0"/>
-  </radialGradient>
-  <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#3b4f85" stop-opacity="0.95"/><stop offset="1" stop-color="#3b4f85" stop-opacity="0.35"/>
-  </linearGradient>
-  <clipPath id="sky"><rect x="0" y="0" width="512" height="332"/></clipPath>
-  <clipPath id="card"><rect width="512" height="512" rx="112"/></clipPath>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="0.6" stop-color="#121b36"/><stop offset="1" stop-color="#1a1530"/></linearGradient>
+<linearGradient id="am" x1="0" x2="0" y1="70" y2="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffd590"/><stop offset="1" stop-color="#ff9a2a"/></linearGradient>
+<linearGradient id="tl" x1="0" x2="0" y1="96" y2="412" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a8f0e4"/><stop offset="1" stop-color="#5cc9b8"/></linearGradient>
 </defs>
-<g clip-path="url(#card)">
-  <rect width="512" height="512" fill="url(#bg)"/>
-  <circle cx="226" cy="300" r="200" fill="url(#glow)"/>
-  <g stroke="#3b4f85" stroke-width="3" fill="none" opacity="0.8">
-    <line x1="0" y1="370" x2="512" y2="370"/>
-    <line x1="0" y1="420" x2="512" y2="420"/>
-    <line x1="0" y1="484" x2="512" y2="484"/>
-    <line x1="256" y1="332" x2="256" y2="512"/>
-    <line x1="196" y1="332" x2="76" y2="512"/>
-    <line x1="316" y1="332" x2="436" y2="512"/>
-    <line x1="136" y1="332" x2="-104" y2="512"/>
-    <line x1="376" y1="332" x2="616" y2="512"/>
-  </g>
-  <line x1="0" y1="332" x2="512" y2="332" stroke="#7fe0d0" stroke-width="5"/>
-  <g clip-path="url(#sky)" fill="url(#sun)">
-    <circle cx="222" cy="290" r="100"/>
-    <rect x="300" y="92" width="44" height="260" rx="22"/>
-  </g>
-  <path d="M136 456 L196 404 L322 404" fill="none" stroke="#7fe0d0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="136" cy="456" r="16" fill="#7fe0d0"/>
-  <circle cx="322" cy="404" r="10" fill="#f4efe6"/>
-</g>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<circle cx="98" cy="98" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="98" cy="156" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="98" cy="214" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="98" cy="272" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="98" cy="330" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="98" cy="388" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="156" cy="98" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="156" cy="156" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="156" cy="214" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="156" cy="272" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="156" cy="330" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="156" cy="388" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="214" cy="98" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="214" cy="156" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="214" cy="214" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="214" cy="272" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="214" cy="330" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="214" cy="388" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="272" cy="98" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="272" cy="156" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="272" cy="214" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="272" cy="272" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="272" cy="330" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="272" cy="388" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="330" cy="98" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="330" cy="156" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="330" cy="214" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="330" cy="272" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="330" cy="330" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="330" cy="388" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="388" cy="98" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="388" cy="156" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="388" cy="214" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="388" cy="272" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="388" cy="330" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="388" cy="388" r="6" fill="#3b4f85" opacity="0.8"/>
+<path d="M342 120 V334 A54 54 0 0 1 288 388 H224 A54 54 0 0 1 170 334 V298 A54 54 0 0 1 224 244 H342" fill="none" stroke="url(#tl)" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="342" cy="110" r="40" fill="#0b1020"/>
+<circle cx="342" cy="110" r="31" fill="url(#am)"/>
 </svg>

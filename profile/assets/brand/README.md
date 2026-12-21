@@ -1,6 +1,6 @@
 # Darg Labs brand assets
 
-The mark is a lowercase **d** rising like the sun over a robot floor grid, with a robot's path across it: *darg* is Scots for a day's work.
+The mark is a robot's route across a grid that traces a lowercase **d**, starting from an amber robot: worlds that robots move through, and *darg*, Scots for a day's work.
 
 | file | use |
 |---|---|
