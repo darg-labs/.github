@@ -21,6 +21,10 @@
 | Project | What it is |
 |---|---|
 | [**waremax**](https://github.com/darg-labs/waremax) | Deterministic warehouse simulator and RL benchmark for robot fleets, with Gymnasium environments, heuristic baselines and an LLM-agent interface. On `MixedFleetTight-v1`, a one-step rollout over the simulator's own snapshots beats the best hand-written rule by 9.3 ± 2.7 points of service level over 30 benchmark seeds, so there is measured room for learners. |
+| [**rus**](https://github.com/darg-labs/rus) | A robotics runtime in Rust where a language model plans, learned policies act, and an answer-set solver checks every step against hard rules. In a grid warehouse, DQN without the shield broke a hard rule 484–575 times per 200 training episodes across 5 recorded reruns; with the shield, never. |
+| [**haud**](https://github.com/darg-labs/haud) | A safety shield for any robot policy: RL, LLM planner or VLA. Rules are answer-set denials or plain English; unsafe actions are blocked or replaced before they run. A local 3B LLM planner broke a hard rule on 56 of 100 sealed tasks; with haud, on none, and an empty-rules control matches the unshielded run step for step. |
+| [**popgen**](https://github.com/darg-labs/popgen) | A seeded population simulator with spatial RL tasks, where the simulator computes the reward. On `SpatialReciprocity-v0` the district-aware heuristic leaves +312.4 ± 26.5 to a partner-aware oracle on 30 of 30 sealed seeds, and PPO ties the best heuristic on `Commute-v0` but falls behind on held-out maps. |
+| [**aumrie**](https://github.com/darg-labs/aumrie) | Kitchen and pantry perception with local open vision-language models: a camera watches the door, pose spots each take or put, and the model keeps a grounded, structured inventory on a CPU. Early: a smoke test, not yet an evaluation. |
 
 ### How we work
 
