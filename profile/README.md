@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Darg Labs: physical AI, industrial AI, open research. Scotland, UK." width="100%">
 </p>
 
-**Darg Labs** is an open-research lab for physical and industrial AI, based in Scotland, UK. We build the worlds, benchmarks and runtimes that robots, fleets and industrial machines learn in and are tested against. Every result we publish comes with the seeds, the command and the file it came from.
+**Darg Labs builds open-source software for teaching robots and testing them before they touch the real world:** simulated worlds to train in, benchmarks that measure them, and safety checks that stop them breaking rules. We are an open-research lab for physical and industrial AI, based in Scotland, UK. Every result we publish comes with the seeds, the command and the file it came from, so anyone can check it.
 
 *Darg* is Scots for a day's work.
 
@@ -18,13 +18,15 @@
 
 ### Projects
 
-| Project | What it is |
-|---|---|
-| [**waremax**](https://github.com/darg-labs/waremax) | Deterministic warehouse simulator and RL benchmark for robot fleets, with Gymnasium environments, heuristic baselines and an LLM-agent interface. On `MixedFleetTight-v1`, a one-step rollout over the simulator's own snapshots beats the best hand-written rule by 9.3 ± 2.7 points of service level over 30 benchmark seeds, so there is measured room for learners. |
-| [**rus**](https://github.com/darg-labs/rus) | A robotics runtime in Rust where a language model plans, learned policies act, and an answer-set solver checks every step against hard rules. In a grid warehouse, DQN without the shield broke a hard rule 484–575 times per 200 training episodes across 5 recorded reruns; with the shield, never. |
-| [**haud**](https://github.com/darg-labs/haud) | A safety shield for any robot policy: RL, LLM planner or VLA. Rules are answer-set denials or plain English; unsafe actions are blocked or replaced before they run. A local 3B LLM planner broke a hard rule on 56 of 100 sealed tasks; with haud, on none, and an empty-rules control matches the unshielded run step for step. |
-| [**popgen**](https://github.com/darg-labs/popgen) | A seeded population simulator with spatial RL tasks, where the simulator computes the reward. On `SpatialReciprocity-v0` the district-aware heuristic leaves +312.4 ± 26.5 to a partner-aware oracle on 30 of 30 sealed seeds, and PPO ties the best heuristic on `Commute-v0` but falls behind on held-out maps. |
-| [**aumrie**](https://github.com/darg-labs/aumrie) | Kitchen and pantry perception with local open vision-language models: a camera watches the door, pose spots each take or put, and the model keeps a grounded, structured inventory on a CPU. Early: a smoke test, not yet an evaluation. |
+| Project | What it is | Result |
+|---|---|---|
+| [**waremax**](https://github.com/darg-labs/waremax) | A warehouse simulator: software dispatches a fleet of robots, and the simulator scores how many orders ship on time. A benchmark for RL and LLM agents. | A simple look-ahead beats the best hand-written dispatch rule by **9.3 ± 2.7** points of service level, so there is room for learning. [receipt](https://github.com/darg-labs/waremax/blob/main/crates/waremax-gym/python/results/baselines_v1.md) |
+| [**rus**](https://github.com/darg-labs/rus) | Robot control software in Rust: an AI model plans, a learned policy acts, and a logic solver checks every step against hard safety rules. | Without the safety check, a learner broke a rule **484–575** times in training; with it, **0**, in every recorded run. [receipt](https://github.com/darg-labs/rus/blob/main/receipts/rl/summary.md) |
+| [**haud**](https://github.com/darg-labs/haud) | A safety check you put in front of any robot policy: write the rules once (as logic or plain English) and unsafe actions are blocked before they run. | A small AI planner broke a rule on **56 of 100** test tasks; behind haud, **0 of 100**. [receipt](https://github.com/darg-labs/haud/blob/main/receipts/llm/summary.md) |
+| [**popgen**](https://github.com/darg-labs/popgen) | A simulated town whose people move, meet and commute, for training AI that has to act among others in shared space. | A trained agent matches the best hand-written route planner in the training town (**66.0** vs **62.1**) but falls to **10.0** in unseen towns. [receipt](https://github.com/darg-labs/popgen/blob/main/crates/popgen-gym/results/baselines_heldout_v0.md) |
+| [**aumrie**](https://github.com/darg-labs/aumrie) | A camera watches a fridge or pantry door and keeps a list of what is inside, using small open AI models on an ordinary computer. | First test only: it reads shelf photos into a structured list on a CPU, but misses items and is not yet evaluated. [receipt](https://github.com/darg-labs/aumrie/tree/main/receipts/2026-12-21-snapshot-qwen3.5-4b-cpu) |
+
+Results are from sealed test seeds that are never used to build or tune, with 95% confidence intervals where they apply; each repo's `CLAIMS.md` lists every number and where it comes from.
 
 ### How we work
 
