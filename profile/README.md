@@ -1,12 +1,34 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="Darg Labs: physical AI, industrial AI, open research. Scotland, UK." width="100%">
+</p>
 
-<!--
+**Darg Labs** is an open-research lab for physical and industrial AI, based in Scotland, UK. We build the worlds, benchmarks and runtimes that robots, fleets and industrial machines learn in and are tested against. Every result we publish comes with the seeds, the command and the file it came from.
 
-**Here are some ideas to get you started:**
+*Darg* is Scots for a day's work.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+### What we work on
+
+- **Worlds for embodied reinforcement learning.** Simulators that replay bit-for-bit from a seed, and in which the simulator computes the reward instead of a model judging it.
+- **Fleets and warehouses.** Dispatching, path finding and coordination for many robots sharing one floor.
+- **Agents in shared space.** Populations of agents that move, meet and cooperate, as testbeds for robots that work among people.
+- **Safety that can be checked.** Hard rules verified at every step, so a policy that breaks one is caught instead of averaged away.
+- **Industrial AI.** Inspection, maintenance and process control on the plant floor.
+- **Perception on hardware you already own.** Real-time sensing on CPUs and embedded boards, within the control loop's deadline.
+
+### Projects
+
+| Project | What it is |
+|---|---|
+| [**waremax**](https://github.com/darg-labs/waremax) | Deterministic warehouse simulator and RL benchmark for robot fleets, with Gymnasium environments, heuristic baselines and an LLM-agent interface. On `MixedFleetTight-v1`, a one-step rollout over the simulator's own snapshots beats the best hand-written rule by 9.3 ± 2.7 points of service level over 30 benchmark seeds, so there is measured room for learners. |
+| [**awesome-warehouse-simulation**](https://github.com/darg-labs/awesome-warehouse-simulation) | Curated list of open warehouse and fulfilment simulators, RL environments, multi-robot path finding, fleet control and benchmarks. |
+
+### How we work
+
+- **Receipts.** Every number in a README links to the committed file it came from, and each repo keeps a claims ledger.
+- **Sealed evaluation.** Test seeds are never used to build or tune, and a test fails if selection code reads them.
+- **Controls and headroom.** Random, heuristic and oracle baselines sit beside every result, so the room left for learning is visible.
+- **Negative results stay in.** What doesn't work yet is listed in each README.
+
+---
+
+<sub>Darg Labs · Scotland, UK · sibling of <a href="https://github.com/skelf-labs">Skelf Labs</a></sub>
