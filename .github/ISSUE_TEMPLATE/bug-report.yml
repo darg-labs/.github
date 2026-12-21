@@ -1,0 +1,65 @@
+name: Bug report
+description: Something is wrong, crashes, or does not match the docs.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please search the open issues first. Security problems go through private vulnerability reporting (see SECURITY.md), not here.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: The exact commands, with the environment ID, scenario or config, and the seed(s). The smaller the reproduction, the faster we can fix it.
+      placeholder: |
+        1. pip install ./...
+        2. python -c "..."
+        3. seed: 1000
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: The full error message, traceback or log. It is formatted as code automatically.
+      render: text
+  - type: input
+    id: commit
+    attributes:
+      label: Commit
+      description: Output of `git rev-parse --short HEAD`, or the package version.
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: OS and architecture, Python and Rust versions, and any GPU.
+      placeholder: "Ubuntu 24.04 x86-64, Python 3.12, Rust 1.89, CPU only"
+    validations:
+      required: true
+  - type: dropdown
+    id: determinism
+    attributes:
+      label: Does it affect results?
+      description: Does this bug change a published number, a trajectory for a fixed seed, or the seed split?
+      options:
+        - "No"
+        - "Yes, it changes a published number or trajectory"
+        - "Yes, it affects sealed or held-out seeds"
+        - "Not sure"
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched the open issues and this is not a duplicate.
+          required: true
+        - label: I reproduced this on the latest `main`.

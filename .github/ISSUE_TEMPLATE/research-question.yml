@@ -1,0 +1,56 @@
+name: Research question or experiment
+description: Propose an experiment, with a hypothesis, controls and a sealed-seed plan.
+title: "Research: "
+labels: ["research"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Research issues end in a written result, positive or negative, with receipts committed and a CLAIMS row for every number. Plan the controls and the seed split before running anything.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: The question, in one or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis
+      description: What you expect, stated so the experiment could show it is wrong. Include the effect size that would count as a result.
+      placeholder: "A policy distilled from the rollout reference beats `auction` on Env-v1 by at least 3 points of service level, paired over the sealed seeds."
+    validations:
+      required: true
+  - type: textarea
+    id: controls
+    attributes:
+      label: Controls
+      description: The baselines and negative controls run on the same seeds (for example random or masked-random, the best heuristic, a shuffled or evidence-withheld control).
+    validations:
+      required: true
+  - type: textarea
+    id: seeds
+    attributes:
+      label: Sealed-seed plan
+      description: |
+        Which seeds are used for development and selection, which sealed seeds are used for the final evaluation, and how you guarantee the sealed seeds are never used to tune, select or stop early. Sealed seeds are touched once, through the repository's benchmark script.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Method
+      description: What you will run, with the commands or scripts, the number of seeds and training runs, and how you will compute confidence intervals.
+    validations:
+      required: true
+  - type: textarea
+    id: compute
+    attributes:
+      label: Compute
+      description: Rough CPU or GPU time, and the hardware you will record in the CLAIMS row.
+  - type: textarea
+    id: output
+    attributes:
+      label: Expected output
+      description: The receipts (CSV, JSON, logs) you will commit, and where the written result will go (a doc, the README results table, "What doesn't work yet").

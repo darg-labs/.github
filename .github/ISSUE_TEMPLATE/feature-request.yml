@@ -1,0 +1,42 @@
+name: Feature request
+description: Suggest a new capability or an improvement.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For a new task or environment ID, use the **New environment** form. For an open question that needs an experiment, use the **Research question** form.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What are you trying to do, and what stops you today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should change? Name the files, APIs or commands involved if you know them.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other ways to solve the problem, including doing nothing.
+  - type: textarea
+    id: results
+    attributes:
+      label: Effect on results
+      description: Would this change any trajectory for a fixed seed, any published number or any environment ID? If so, it needs a version bump and new receipts.
+  - type: dropdown
+    id: contribute
+    attributes:
+      label: Would you like to implement it?
+      options:
+        - "Yes, I would like to open a pull request"
+        - "Maybe, with some pointers"
+        - "No, I am suggesting it"
+    validations:
+      required: true

@@ -1,0 +1,72 @@
+name: New environment or task
+description: Propose a new world, task or environment ID with a reward a program can check.
+title: "New environment: "
+labels: ["new environment"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Darg Labs environments are worlds that check their own answers: the reward is computed by a program, runs replay from a seed, and every result sits next to random and heuristic baselines with confidence intervals. Please fill in every section; a proposal that can't say how the reward is computed, or why a simple rule doesn't already solve it, isn't ready yet.
+  - type: input
+    id: env-id
+    attributes:
+      label: Proposed ID
+      description: A versioned Gymnasium-style ID.
+      placeholder: "Project/TaskName-v0"
+    validations:
+      required: true
+  - type: textarea
+    id: measures
+    attributes:
+      label: What it measures
+      description: What capability does this task test, and why does it matter for robots or machines in the real world? Two to four sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: reward
+    attributes:
+      label: How the reward is computed
+      description: The exact formula and the code (or check) that computes it. Rewards must be computed by the world from its own state, not judged by a model. Flag any component that is not programmatic.
+    validations:
+      required: true
+  - type: textarea
+    id: spaces
+    attributes:
+      label: Observations, actions and episode end
+      description: Observation and action spaces, action masking, termination vs truncation, episode length.
+    validations:
+      required: true
+  - type: textarea
+    id: seeds
+    attributes:
+      label: Seed splits
+      description: |
+        The seed ranges for training, selection (dev) and sealed benchmark evaluation, and how they are kept disjoint. Say whether part of the sealed set comes from a held-out setting (a layout, scale or generator family never used in development), and what test will fail if selection code reads sealed seeds.
+      placeholder: |
+        train: 0-999; selection: 2000-2999; sealed benchmark: 1000-1029; held-out: 8000-8999 on the larger layout
+    validations:
+      required: true
+  - type: textarea
+    id: baselines
+    attributes:
+      label: Baselines
+      description: Which baselines will be reported (at least random or masked-random and one or more non-learned heuristics), and an upper bound or oracle if the world allows one, so the headroom is visible.
+    validations:
+      required: true
+  - type: textarea
+    id: heuristic
+    attributes:
+      label: Why a heuristic doesn't solve it
+      description: Evidence, or a plan to get evidence, that the best simple rule leaves measurable room (upper bound minus best heuristic). A task on which random equals the best heuristic doesn't discriminate between policies.
+    validations:
+      required: true
+  - type: textarea
+    id: determinism
+    attributes:
+      label: Determinism and cost
+      description: What replays byte-for-byte from a seed, and what does not (wall clock, network, GPU). Rough CPU time per episode.
+  - type: textarea
+    id: prior-work
+    attributes:
+      label: Related work
+      description: Existing environments or benchmarks that test something similar, and how this one differs.

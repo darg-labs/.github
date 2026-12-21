@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and discussion
+    url: https://github.com/darg-labs/.github/discussions
+    about: Ask a question, share a result or float an idea before opening an issue.
+  - name: Darg Labs roadmap
+    url: https://github.com/orgs/darg-labs/projects/1
+    about: See what is planned (Now, Next, Later) and find an issue to pick up.
+  - name: Good first issues across Darg Labs
+    url: https://github.com/issues?q=org%3Adarg-labs+label%3A%22good+first+issue%22+is%3Aopen
+    about: Small, well-scoped issues with pointers.
+  - name: Report a security vulnerability
+    url: https://github.com/darg-labs/.github/blob/main/SECURITY.md
+    about: Report vulnerabilities privately through GitHub private vulnerability reporting, never in a public issue.

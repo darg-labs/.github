@@ -29,6 +29,12 @@
 - **Controls and headroom.** Random, heuristic and oracle baselines sit beside every result, so the room left for learning is visible.
 - **Negative results stay in.** What doesn't work yet is listed in each README.
 
+### Work with us
+
+- **Contribute.** Everything we plan is an issue on the [Darg Labs roadmap](https://github.com/orgs/darg-labs/projects/1). Start with the [good first issues](https://github.com/issues?q=org%3Adarg-labs+label%3A%22good+first+issue%22+is%3Aopen) across our repositories, and read the [contributing guide](https://github.com/darg-labs/.github/blob/main/CONTRIBUTING.md).
+- **Research collaborators are welcome.** If you want to run an experiment on one of our worlds, add a baseline or propose a new environment, open an issue or start a thread in [Discussions](https://github.com/darg-labs/.github/discussions).
+- **Where we are.** Scotland, UK. We work in the open, so you can contribute from anywhere.
+
 ---
 
 <sub>Darg Labs · Scotland, UK · sibling of <a href="https://github.com/skelf-labs">Skelf Labs</a></sub>
