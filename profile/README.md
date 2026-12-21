@@ -33,6 +33,7 @@
 
 - **Contribute.** Everything we plan is an issue on the [Darg Labs roadmap](https://github.com/orgs/darg-labs/projects/1). Start with the [good first issues](https://github.com/issues?q=org%3Adarg-labs+label%3A%22good+first+issue%22+is%3Aopen) across our repositories, and read the [contributing guide](https://github.com/darg-labs/.github/blob/main/CONTRIBUTING.md).
 - **Research collaborators are welcome.** If you want to run an experiment on one of our worlds, add a baseline or propose a new environment, open an issue or start a thread in [Discussions](https://github.com/darg-labs/.github/discussions).
+- **Community forum.** The [Darg Labs forum](https://github.com/orgs/darg-labs/discussions) has the [call for contributors](https://github.com/orgs/darg-labs/discussions/1), the [mentorship programme](https://github.com/orgs/darg-labs/discussions/2) and [eight contributor tracks](https://github.com/orgs/darg-labs/discussions/9), from robot learning to robot safety.
 - **Where we are.** Scotland, UK. We work in the open, so you can contribute from anywhere.
 
 ---
