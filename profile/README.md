@@ -8,6 +8,7 @@
 
 ### What we work on
 
+- **Data and RL environments.** We are in the data-gathering business: we procure reinforcement-learning environments and gather the data behind them for robotics and industrial domains, to the same standard as our own work, with deterministic replay, rewards a program can check and sealed test seeds.
 - **Worlds for embodied reinforcement learning.** Simulators that replay bit-for-bit from a seed, and in which the simulator computes the reward instead of a model judging it.
 - **Fleets and warehouses.** Dispatching, path finding and coordination for many robots sharing one floor.
 - **Agents in shared space.** Populations of agents that move, meet and cooperate, as testbeds for robots that work among people.
