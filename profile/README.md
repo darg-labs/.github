@@ -70,6 +70,14 @@ Results from simulators are on sealed test seeds that are never used to build or
 - **Community forum.** The [Darg Labs forum](https://github.com/orgs/darg-labs/discussions) has the [call for contributors](https://github.com/orgs/darg-labs/discussions/1), the [mentorship programme](https://github.com/orgs/darg-labs/discussions/2) and [eight contributor tracks](https://github.com/orgs/darg-labs/discussions/9), from robot learning to robot safety.
 - **Where we are.** Scotland, UK. We work in the open, so you can contribute from anywhere.
 
+### Contributors
+
+<!-- contributors:start -->
+
+No one is on the wall yet. **Be the first:** pick a [good first issue](https://github.com/orgs/darg-labs/discussions/26), take an item from the [roadmap](https://github.com/orgs/darg-labs/projects/1) or say hello in [Discussions](https://github.com/orgs/darg-labs/discussions). Merged pull requests, issues and discussion threads all count, and the wall is rebuilt every week.
+
+<!-- contributors:end -->
+
 ---
 
 <sub>Darg Labs · Scotland, UK · sibling of <a href="https://github.com/skelf-labs">Skelf Labs</a></sub>
