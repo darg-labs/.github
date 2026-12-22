@@ -33,7 +33,7 @@ Software that stands between a policy and the robot and checks every action agai
 
 | Project | What it is | Result |
 |---|---|---|
-| [**haud**](https://github.com/darg-labs/haud) | A safety check you put in front of any robot policy: write the rules once (as logic or plain English) and unsafe actions are blocked before they run. | A small AI planner broke a rule on **56 of 100** test tasks; behind haud, **0 of 100**. [receipt](https://github.com/darg-labs/haud/blob/main/receipts/llm/summary.md) |
+| [**haud**](https://github.com/darg-labs/haud) | A safety check you put in front of any robot policy: write the rules once (as logic or plain English) and unsafe actions are blocked before they run. | Unshielded planners broke a rule on **56–77 of 100** test tasks; behind haud, **0**, and no task was lost (with replanning, success rose). [receipts](https://github.com/darg-labs/haud/blob/main/CLAIMS.md) |
 | [**rus**](https://github.com/darg-labs/rus) | Robot control software in Rust: an AI model plans, a learned policy acts, and a logic solver checks every step against hard safety rules. | Without the safety check, a learner broke a rule **432** times in 200 training episodes; with it, **0**. Bit-reproducible from a fixed seed. [receipt](https://github.com/darg-labs/rus/blob/main/receipts/rl/summary.md) |
 
 #### Engineering and integration toolchain
