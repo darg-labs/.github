@@ -25,14 +25,9 @@ Keep comments specific. "I'd like to work on this" plus a two-line plan gets you
 
 ## 3. Join a contributor team
 
-As projects gain regular contributors, each one gets a contributor team (for example `waremax-contributors`) with triage access. Members can label, assign and close issues, and they are asked to review pull requests in their area.
+Every project and curated list has a contributor team, named after the repository (for example `contrib-waremax`), with triage access to that one repository. Members can label, assign and close issues, and they are asked to review pull requests in their area.
 
-We invite people who have:
-
-- had several pull requests merged in that project, and
-- helped other people: reviews, answers in Discussions, issue triage.
-
-There's no fixed number. If you think you're ready, say so in the [General category](https://github.com/orgs/darg-labs/discussions/categories/general). Being invited puts you in the GitHub organisation, and your profile shows the Darg Labs badge.
+After your first pull request is merged in a repository, a maintainer may invite you to its team; a merged entry in a curated list counts. Reviews, answers in Discussions and careful issue triage are what make an invitation likely, and what make the role useful once you have it. If you think you're ready, say so in the [General category](https://github.com/orgs/darg-labs/discussions/categories/general). Accepting puts you in the GitHub organisation, and if you make your membership public, your profile shows the Darg Labs badge. The details are in [CONTRIBUTING.md](CONTRIBUTING.md#credit-and-contributor-teams).
 
 ## 4. Put it on your CV
 

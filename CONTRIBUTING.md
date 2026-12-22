@@ -56,6 +56,18 @@ There is no CLA and no DCO sign-off. By contributing, you agree that your contri
 
 We welcome research collaborators: people who want to run an experiment on one of our worlds, add a baseline, propose a new environment or co-write a result. Open an issue on the relevant repository with the **Research question** or **New environment** form (offered when you click *New issue*), or start a thread in [Discussions](https://github.com/darg-labs/.github/discussions).
 
+## Credit and contributor teams
+
+**The contributor wall.** The [organisation profile](https://github.com/darg-labs) shows everyone who has taken part in a public Darg Labs repository: merged pull requests and commits count, and so do issues and discussion threads. The wall is rebuilt automatically every week, so you appear without asking.
+
+**Contributor teams.** Each project and each curated list has a team named `contrib-<repo>` (for example `contrib-waremax` or `contrib-awesome-robot-safety`), grouped under a parent team, `contributors`.
+
+- **Who is invited.** After your first pull request is merged in a repository, a maintainer may invite you to that repository's `contrib-<repo>` team. A merged entry in one of the curated lists counts. When you have work merged in another repository, you can be added to its team too. You don't need to ask, but you can mention it in your pull request if you'd like to join.
+- **What it allows.** Triage on that one repository: you can label, assign, close and reopen issues and pull requests, mark duplicates and request reviews, so you can help steer the work you know. It does not let you push, merge or change settings, and it gives no access to any other repository.
+- **What it isn't.** It isn't a job, a maintainer role or a commitment. GitHub needs you to accept an invitation to the organisation for the team to hold your access, but that gives you nothing beyond triage on your teams' repositories. Your membership stays private unless you choose to show it on the organisation page, and you can leave at any time.
+
+If you want a page in the hiring directory, see [darg-labs/talent](https://github.com/darg-labs/talent). A talent page and a team are separate: you can have either, both or neither.
+
 ## Conduct and security
 
 Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md). Report security issues privately as described in [SECURITY.md](SECURITY.md), never in a public issue. For questions, see [SUPPORT.md](SUPPORT.md).
