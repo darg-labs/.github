@@ -18,16 +18,41 @@
 
 ### Projects
 
+#### Worlds and benchmarks
+
+Simulated worlds where robots and AI agents train, and benchmarks that score them with checks a program can run.
+
 | Project | What it is | Result |
 |---|---|---|
 | [**waremax**](https://github.com/darg-labs/waremax) | A warehouse simulator: software dispatches a fleet of robots, and the simulator scores how many orders ship on time. A benchmark for RL and LLM agents. | A simple look-ahead beats the best hand-written dispatch rule by **9.3 ± 2.7** points of service level, so there is room for learning. [receipt](https://github.com/darg-labs/waremax/blob/main/crates/waremax-gym/python/results/baselines_v1.md) |
-| [**rus**](https://github.com/darg-labs/rus) | Robot control software in Rust: an AI model plans, a learned policy acts, and a logic solver checks every step against hard safety rules. | Without the safety check, a learner broke a rule **432** times in 200 training episodes; with it, **0**. Bit-reproducible from a fixed seed. [receipt](https://github.com/darg-labs/rus/blob/main/receipts/rl/summary.md) |
-| [**haud**](https://github.com/darg-labs/haud) | A safety check you put in front of any robot policy: write the rules once (as logic or plain English) and unsafe actions are blocked before they run. | A small AI planner broke a rule on **56 of 100** test tasks; behind haud, **0 of 100**. [receipt](https://github.com/darg-labs/haud/blob/main/receipts/llm/summary.md) |
 | [**popgen**](https://github.com/darg-labs/popgen) | A simulated town whose people move, meet and commute, for training AI that has to act among others in shared space. | A trained agent matches the best hand-written route planner in the training town (**66.0** vs **62.1**) but falls to **10.0** in unseen towns. [receipt](https://github.com/darg-labs/popgen/blob/main/crates/popgen-gym/results/baselines_heldout_v0.md) |
-| [**aumrie**](https://github.com/darg-labs/aumrie) | A camera watches a fridge or pantry door and keeps a list of what is inside, using small open AI models on an ordinary computer. | First test only: it reads shelf photos into a structured list on a CPU, but misses items and is not yet evaluated. [receipt](https://github.com/darg-labs/aumrie/tree/main/receipts/2026-12-21-snapshot-qwen3.5-4b-cpu) |
-| [**graith**](https://github.com/darg-labs/graith) | A package for a robot skill: the policy (learned, scripted or an AI planner) ships together with its safety rules and the test results behind it, so anyone can check the skill before running it. | All **7** test results that graith produced re-run episode by episode in CI and match exactly. [receipt](https://github.com/darg-labs/graith/actions/runs/50927303191) |
-| [**ettle**](https://github.com/darg-labs/ettle) | One record for a whole robotics programme, kept in git: requirements, hazards, calibrations, test evidence and release gates from every subsystem. Coding agents propose updates; people approve them. | No measured result yet. Worked example: the field-test gate lists exactly what's missing. [example](https://github.com/darg-labs/ettle/blob/main/examples/delivery-pilot/projects/kerbside-pilot/state/snapshot.md) |
+
+#### Safety and runtime
+
+Software that stands between a policy and the robot and checks every action against hard rules before it runs.
+
+| Project | What it is | Result |
+|---|---|---|
+| [**haud**](https://github.com/darg-labs/haud) | A safety check you put in front of any robot policy: write the rules once (as logic or plain English) and unsafe actions are blocked before they run. | A small AI planner broke a rule on **56 of 100** test tasks; behind haud, **0 of 100**. [receipt](https://github.com/darg-labs/haud/blob/main/receipts/llm/summary.md) |
+| [**rus**](https://github.com/darg-labs/rus) | Robot control software in Rust: an AI model plans, a learned policy acts, and a logic solver checks every step against hard safety rules. | Without the safety check, a learner broke a rule **432** times in 200 training episodes; with it, **0**. Bit-reproducible from a fixed seed. [receipt](https://github.com/darg-labs/rus/blob/main/receipts/rl/summary.md) |
+
+#### Engineering and integration toolchain
+
+From a CAD model to a shipped robot skill to a whole programme, built for engineering teams and the coding agents (Claude Code, Codex) that work with them.
+
+| Project | What it is | Result |
+|---|---|---|
 | [**worldir**](https://github.com/darg-labs/worldir) | Reads a CAD (STEP) assembly the way a robot needs to: which screw goes where, how tight each fit is, and what a robot cell needs to build it. Tools for AI agents included. | With every part name removed, it identifies **435 of 437** standard parts on a Voron 2.4 printer to the exact size (**99.5%**) and finds Voron Trident's fastener stacks at **91.5%** F1, on one CPU core. [receipt](https://github.com/darg-labs/worldir/blob/main/receipts/2026-12-21-voron-gates/README.md) |
+| [**graith**](https://github.com/darg-labs/graith) | A package for a robot skill: the policy (learned, scripted or an AI planner) ships together with its safety rules and the test results behind it, so anyone can check the skill before running it. | All **7** test results that graith produced re-run episode by episode in CI and match exactly. [receipt](https://github.com/darg-labs/graith/actions/runs/50927303191) |
+| [**ettle**](https://github.com/darg-labs/ettle) | Project and system integration for a robotics programme, kept in git: requirements, hazards, calibrations, test evidence and release gates from every subsystem in one place. Your coding agent pulls data in through the connectors it already has and proposes updates; people approve them. | No measured result yet. Worked example: the field-test gate lists exactly what's missing. [example](https://github.com/darg-labs/ettle/blob/main/examples/delivery-pilot/projects/kerbside-pilot/state/snapshot.md) |
+
+#### Perception
+
+Seeing the physical world with small open models on hardware you already own.
+
+| Project | What it is | Result |
+|---|---|---|
+| [**aumrie**](https://github.com/darg-labs/aumrie) | A camera watches a fridge or pantry door and keeps a list of what is inside, using small open AI models on an ordinary computer. | First test only: it reads shelf photos into a structured list on a CPU, but misses items and is not yet evaluated. [receipt](https://github.com/darg-labs/aumrie/tree/main/receipts/2026-12-21-snapshot-qwen3.5-4b-cpu) |
 
 Results from simulators are on sealed test seeds that are never used to build or tune, with 95% confidence intervals where they apply; worldir's are on CAD files with every part name removed. Each repo that reports a number keeps a `CLAIMS.md` listing every number and where it comes from.
 
