@@ -56,6 +56,18 @@ Seeing the physical world with small open models on hardware you already own.
 
 Results from simulators are on sealed test seeds that are never used to build or tune, with 95% confidence intervals where they apply; worldir's are on CAD files with every part name removed. Each repo that reports a number keeps a `CLAIMS.md` listing every number and where it comes from.
 
+### Curated lists
+
+Seven awesome lists for physical and industrial AI. Each one includes Darg Labs projects where they fit; those entries are marked as ours and meet the same inclusion criteria as every other entry. Suggestions are welcome as pull requests.
+
+- [Awesome Warehouse Simulation](https://github.com/darg-labs/awesome-warehouse-simulation): warehouse and fulfilment simulators, RL environments, multi-robot path finding, fleet control and routing solvers.
+- [Awesome Spatial Agent Simulation](https://github.com/darg-labs/awesome-spatial-agent-simulation): simulating many agents that move and interact in space, and learning in those simulations.
+- [Awesome Robot Safety](https://github.com/darg-labs/awesome-robot-safety): tools, benchmarks, guidance and papers for making robots and embodied agents provably or measurably safe.
+- [Awesome Robot Learning Environments](https://github.com/darg-labs/awesome-robot-learning-environments): simulators, RL and imitation-learning environments, benchmarks and training frameworks for robot learning.
+- [Awesome Robot Foundation Models](https://github.com/darg-labs/awesome-robot-foundation-models): open VLA models, robot policies, world models, datasets and training code.
+- [Awesome Industrial AI](https://github.com/darg-labs/awesome-industrial-ai): AI for factory floors, process plants, robot cells and industrial equipment.
+- [Awesome Edge Robot Perception](https://github.com/darg-labs/awesome-edge-robot-perception): real-time robot perception on CPUs and embedded hardware.
+
 ### How we work
 
 - **Receipts.** Every number in a README links to the committed file it came from, and each repo keeps a claims ledger.
