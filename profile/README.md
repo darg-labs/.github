@@ -87,8 +87,8 @@ Seven awesome lists for physical and industrial AI. Each one includes Darg Labs 
 <!-- contributors:start -->
 
 <p align="left">
-<a href="https://github.com/dantebo3010"><img src="https://github.com/dantebo3010.png?size=96" width="48" height="48" alt="dantebo3010" title="dantebo3010"></a>
 <a href="https://github.com/VENKATESH7569"><img src="https://github.com/VENKATESH7569.png?size=96" width="48" height="48" alt="VENKATESH7569" title="VENKATESH7569"></a>
+<a href="https://github.com/dantebo3010"><img src="https://github.com/dantebo3010.png?size=96" width="48" height="48" alt="dantebo3010" title="dantebo3010"></a>
 <a href="https://github.com/olaf6630"><img src="https://github.com/olaf6630.png?size=96" width="48" height="48" alt="olaf6630" title="olaf6630"></a>
 <a href="https://github.com/Neeraj111010"><img src="https://github.com/Neeraj111010.png?size=96" width="48" height="48" alt="Neeraj111010" title="Neeraj111010"></a>
 </p>
