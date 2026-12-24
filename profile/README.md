@@ -86,7 +86,14 @@ Seven awesome lists for physical and industrial AI. Each one includes Darg Labs 
 
 <!-- contributors:start -->
 
-No one is on the wall yet. **Be the first:** pick a [good first issue](https://github.com/orgs/darg-labs/discussions/26), take an item from the [roadmap](https://github.com/orgs/darg-labs/projects/1) or say hello in [Discussions](https://github.com/orgs/darg-labs/discussions). Merged pull requests, issues and discussion threads all count, and the wall is rebuilt every week.
+<p align="left">
+<a href="https://github.com/dantebo3010"><img src="https://github.com/dantebo3010.png?size=96" width="48" height="48" alt="dantebo3010" title="dantebo3010"></a>
+<a href="https://github.com/VENKATESH7569"><img src="https://github.com/VENKATESH7569.png?size=96" width="48" height="48" alt="VENKATESH7569" title="VENKATESH7569"></a>
+<a href="https://github.com/olaf6630"><img src="https://github.com/olaf6630.png?size=96" width="48" height="48" alt="olaf6630" title="olaf6630"></a>
+<a href="https://github.com/Neeraj111010"><img src="https://github.com/Neeraj111010.png?size=96" width="48" height="48" alt="Neeraj111010" title="Neeraj111010"></a>
+</p>
+
+Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/orgs/darg-labs/discussions/26), take an item from the [roadmap](https://github.com/orgs/darg-labs/projects/1) or say hello in [Discussions](https://github.com/orgs/darg-labs/discussions).
 
 <!-- contributors:end -->
 
